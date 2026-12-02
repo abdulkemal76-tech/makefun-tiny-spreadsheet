@@ -1,0 +1,1 @@
+export function cy(F,at){let dp=f=>{let o=[];for(let q of f.Q)o.push(...F.filter(g=>g[1]>=q[1]&&g[1]<=(q[3]||q[1])&&g[2]>=q[2]&&g[2]<=(q[4]||q[2])));return o},C=new Set();for(let f of F){let s=[f],t=dp(f);while(t.length){let w=t.pop();if(w===f){C.add(f);break}if(!s.includes(w))t.push(...(s.push(w),dp(w)))}}return C}
